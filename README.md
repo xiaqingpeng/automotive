@@ -1,6 +1,6 @@
-# Enterprise Android Automotive OS
+# Android Automotive OS
 
-大型车企商用级 Android Automotive 项目
+Android Automotive 项目
 
 ## 项目架构
 
@@ -150,11 +150,3 @@ git clone <repository-url>
 - 代码质量检查
 - 自动化发布
 
-## 许可证
-
-Copyright © 2024 Enterprise Automotive. All rights reserved.
-
-## 联系方式
-
-- 技术支持：support@example.com
-- 项目主页：https://github.com/example/automotive
