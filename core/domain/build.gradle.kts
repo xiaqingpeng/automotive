@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.example.automotive.core.domain"
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         minSdk = 33

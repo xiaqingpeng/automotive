@@ -1,8 +1,0 @@
-com.example.automotive.shared-pngs-0 /Applications/qingpengxia/develop/android/aaos/shared/build/generated/res/pngs/debug
-com.example.automotive.shared-updated_navigation_xml-1 /Applications/qingpengxia/develop/android/aaos/shared/build/generated/updated_navigation_xml/debug
-com.example.automotive.shared-mergeDebugResources-2 /Applications/qingpengxia/develop/android/aaos/shared/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
-com.example.automotive.shared-mergeDebugResources-3 /Applications/qingpengxia/develop/android/aaos/shared/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
-com.example.automotive.shared-debug-4 /Applications/qingpengxia/develop/android/aaos/shared/build/intermediates/merged_res/debug/mergeDebugResources
-com.example.automotive.shared-debug-5 /Applications/qingpengxia/develop/android/aaos/shared/build/intermediates/packaged_res/debug/packageDebugResources
-com.example.automotive.shared-debug-6 /Applications/qingpengxia/develop/android/aaos/shared/src/debug/res
-com.example.automotive.shared-main-7 /Applications/qingpengxia/develop/android/aaos/shared/src/main/res

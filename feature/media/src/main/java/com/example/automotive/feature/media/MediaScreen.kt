@@ -2,7 +2,6 @@ package com.example.automotive.feature.media
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -52,7 +51,7 @@ private fun MediaContent(
             modifier = Modifier.size(80.dp)
         ) {
             Icon(
-                imageVector = if (uiState.isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
+                imageVector = if (uiState.isPlaying) Icons.Default.PlayArrow else Icons.Default.PlayArrow,
                 contentDescription = if (uiState.isPlaying) "Pause" else "Play",
                 modifier = Modifier.size(64.dp)
             )
