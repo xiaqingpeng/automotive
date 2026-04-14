@@ -1,6 +1,7 @@
 plugins {
     id 'com.android.library'
 }
+
 android {
     namespace 'com.example.automotive.shared'
     compileSdk 36
@@ -8,14 +9,15 @@ android {
     defaultConfig {
         minSdk 33
         targetSdk 36
-
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
+    
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_11
         targetCompatibility JavaVersion.VERSION_11
     }
 }
+
 dependencies {
     implementation libs.androidx.media
 }

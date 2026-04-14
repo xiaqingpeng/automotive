@@ -25,3 +25,14 @@ dependencyResolutionManagement {
 rootProject.name = "automotive"
 include(":app")
 include(":shared")
+
+// Core modules - 逐步添加
+// include(":core:common")
+// include(":core:data")
+// include(":core:domain")
+// include(":core:ui")
+
+// Feature modules - 逐步添加
+// include(":feature:media")
+// include(":feature:navigation")
+// include(":feature:settings")
